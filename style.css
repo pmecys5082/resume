@@ -1,0 +1,186 @@
+/* ================= @media ================= */
+/* 
+0 - 320px
+320px - 500px
+500px - 740px
+740px - 980px
+980px - 1200px
+1200 - ++++
+*/
+
+/* ================= Global ================= */
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+strong {
+    display: block;
+}
+
+body {
+    border-top: 10px solid #990001;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 500;
+    color: #1a1a1a;
+    line-height: 1.25;
+
+    padding: 40px;
+
+    background-color: #fff4db;
+}
+
+@media (min-width) {
+    body {
+        padding: 80px;
+    }
+}
+
+h2 {
+    color: #990001;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 14px;
+    border-bottom: 2px solid #f1b434;
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+    margin-top: 16px;
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+h3+p {
+    font-size: 14px;
+}
+
+h4 {
+    font-size: 16px;
+    font-weight: 800;
+    margin-top: 16px;
+}
+
+h4+p {
+    font-size: 14px;
+}
+
+ul {
+    list-style: disc;
+    list-style-position: inside;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+ul li::marker {
+    color: #990001;
+}
+
+/* ================= Header ================= */
+
+header {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+
+}
+
+@media (min-width: 740px) {
+    header {
+        flex-direction: row;
+        align-items: flex-end;
+    }
+
+}
+
+header h1 {
+    font-size: 36px;
+    color: rgba(153, 0, 0, 1);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -1px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 20px;
+    line-height: 1;
+}
+
+header div {
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+header ul {
+    list-style: none;
+}
+
+header ul li {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+header ul li a {
+    color: #1a1a1a;
+    text-decoration-color: #990001;
+    text-underline-offset: 4px;
+}
+
+header ul {
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+/* ================= Main ================= */
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin: 40px 0 80px 0;
+}
+
+@media (min-width: 740px) {
+    main {
+        flex-direction: row;
+    }
+}
+
+main aside {
+    width: 100%;
+}
+
+main article {
+    width: 100%;
+}
+
+@media (min-width:740px) {
+    main aside {
+        width: 30%;
+    }
+
+    main article {
+        width: 70%;
+    }
+}
+
+
+/* ================= Aside ================= */
+
+/* ================= Footer ================= */
+
+footer p {
+    text-align: center;
+    color: #990001;
+    padding: 40px 0 0 0;
+    border-top: 2px solid #990001;
+}
